@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laiba-saleem-blog.netlify.app/sitemap.xml
